@@ -14,6 +14,7 @@
 | [0037-sudoku-solver](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0075-sort-colors) |
@@ -297,6 +298,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
+| [0046-permutations](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0090-subsets-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0090-subsets-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
