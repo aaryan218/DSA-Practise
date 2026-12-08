@@ -18,6 +18,7 @@
 | [0048-rotate-image](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0090-subsets-ii) |
@@ -141,6 +142,7 @@
 | [0020-valid-parentheses](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0079-word-search](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0409-longest-palindrome](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [1927-sum-game](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1927-sum-game) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -225,6 +227,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
@@ -275,6 +278,7 @@
 | [0036-valid-sudoku](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0048-rotate-image) |
+| [0079-word-search](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0994-rotting-oranges](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 ## Divide and Conquer
 |  |
@@ -300,6 +304,7 @@
 | [0037-sudoku-solver](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0051-n-queens) |
+| [0079-word-search](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0090-subsets-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Monotonic Stack
