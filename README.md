@@ -147,6 +147,7 @@
 | [0032-longest-valid-parentheses](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0079-word-search](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0409-longest-palindrome](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
+| [0784-letter-case-permutation](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0784-letter-case-permutation) |
 | [1927-sum-game](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1927-sum-game) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -316,6 +317,7 @@
 | [0051-n-queens](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0090-subsets-ii) |
+| [0784-letter-case-permutation](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0784-letter-case-permutation) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Monotonic Stack
 |  |
@@ -431,6 +433,7 @@
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0090-subsets-ii) |
+| [0784-letter-case-permutation](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0784-letter-case-permutation) |
 | [1386-cinema-seat-allocation](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
