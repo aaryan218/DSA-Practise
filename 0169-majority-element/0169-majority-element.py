@@ -4,11 +4,13 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        candidate = count = 0
+        # candidate = count = 0
 
-        for num in nums:
-            if count == 0:
-                candidate = num
-            count += 1 if num == candidate else -1
+        # for num in nums:
+        #     if count == 0:
+        #         candidate = num
+        #     count += 1 if num == candidate else -1
 
-        return candidate
+        # return candidate
+        nums.sort()
+        return nums[len(nums)//2]
