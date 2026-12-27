@@ -23,6 +23,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0090-subsets-ii) |
+| [0169-majority-element](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -70,6 +71,7 @@
 | [0037-sudoku-solver](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0142-linked-list-cycle-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0409-longest-palindrome](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [0460-lfu-cache](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
@@ -216,6 +218,7 @@
 | ------- |
 | [0015-3sum](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0905-sort-array-by-parity](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0912-sort-an-array) |
@@ -306,6 +309,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0169-majority-element](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
@@ -458,6 +462,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [2029-stone-game-ix](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -544,4 +549,8 @@
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
