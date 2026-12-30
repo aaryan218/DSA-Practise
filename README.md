@@ -43,6 +43,7 @@
 | [1636-sort-array-by-increasing-frequency](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1872-stone-game-viii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2540-minimum-common-value](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
@@ -82,6 +83,7 @@
 | [0997-find-the-town-judge](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0997-find-the-town-judge) |
 | [1386-cinema-seat-allocation](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1386-cinema-seat-allocation) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -161,6 +163,7 @@
 | [0409-longest-palindrome](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [0784-letter-case-permutation](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0784-letter-case-permutation) |
 | [1927-sum-game](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1927-sum-game) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -471,6 +474,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [2029-stone-game-ix](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/aaryan218/LeetCode-Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Simulation
