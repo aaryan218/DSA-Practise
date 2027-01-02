@@ -83,6 +83,7 @@
 | [0997-find-the-town-judge](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0997-find-the-town-judge) |
 | [1386-cinema-seat-allocation](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1386-cinema-seat-allocation) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2540-minimum-common-value](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -162,6 +163,7 @@
 | [0079-word-search](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0409-longest-palindrome](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [0784-letter-case-permutation](https://github.com/aaryan218/LeetCode-Solutions/tree/master/0784-letter-case-permutation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1927-sum-game](https://github.com/aaryan218/LeetCode-Solutions/tree/master/1927-sum-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aaryan218/LeetCode-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
